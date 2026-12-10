@@ -81,6 +81,17 @@ const chinaExam: DictionaryResource[] = [
     languageCategory: 'en',
   },
   {
+      id: 'kaoyan-core-2027',
+    name: '27考研核心词1960',
+    description: '2027考研英语核心词汇1960（刘晓艳，2026年10月更新）',
+    category: '中国考试',
+    tags: ['考研'],
+    url: '/dicts/KaoyanCore2027.json',
+    length: 1960,
+    language: 'en',
+    languageCategory: 'en',
+  },
+  {
     id: 'kaoyan_2024',
     name: '考研 2024',
     description: '研究生英语入学考试词库 2024',
